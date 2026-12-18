@@ -166,12 +166,12 @@ Write a JavaScript program using nested loops to print the following pattern:
 for (let i = 5; i >= 1; i--) {
     let line = '';
 
-    // Inner loop: print stars for the current row
+    
     for (let j = 0; j < i; j++) {
         line += '*';
     }
 
-    // Print the current row
+    
     console.log(line);
 }
 
